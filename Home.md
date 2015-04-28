@@ -42,3 +42,5 @@
     <li>Follow  this tutorial to have python scripts run on startup <a href="http://www.raspberrypi-spy.co.uk/2013/07/running-a-python-script-at-boot-using-cron/">http://www.raspberrypi-spy.co.uk/2013/07/running-a-python-script-at-boot-using-cron/</a></li>
   </ul>
 </ul>
+<p><strong>Visual  Diagram:</strong><br>
+  <a href="http://i136.photobucket.com/albums/q170/amoeller/RoboHand%20Diagram.png~original">http://i136.photobucket.com/albums/q170/amoeller/RoboHand%20Diagram.png~original</a></p>
