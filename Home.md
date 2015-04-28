@@ -34,7 +34,7 @@
   </ul>
   <li>Edit  the Raspberry Pi&rsquo;s RFCOMM.conf file – Use the middle part of this tutorial <a href="http://blog.dawnrobotics.co.uk/2013/11/talking-to-a-bluetooth-serial-module-with-a-raspberry-pi/">http://blog.dawnrobotics.co.uk/2013/11/talking-to-a-bluetooth-serial-module-with-a-raspberry-pi/</a></li>
   <ul>
-    <li>Make  sure you get rid of the # symbols for each line under and including rfcomm0.</li>
+    <li>Make  sure you get rid of the # comment symbols for each line under and including rfcomm0.</li>
   </ul>
   <li>Edit  the python script and put in the Mindwave&rsquo;s MAC Address you got before.</li>
   <li>Then  either run the python script or have it run on Raspberry Pi startup.</li>
