@@ -45,7 +45,7 @@
     <li>This  can be done by putting the Mindwave in pair mode by holding the Pair button for  four seconds after you turn it on. Then you can run from the Raspberry Pi in  Terminal without quotes &ldquo;hcitool scan&rdquo; to give you the MAC Address. </li>
     <li>You  can also do this by pairing it to a smartphone and viewing the MAC Address in  your phone&rsquo;s Bluetooth settings.</li>
   </ul>
-  <li>Edit  the Raspberry Pi&rsquo;s RFCOMM.conf file – Use the middle part of this tutorial <a href="http://blog.dawnrobotics.co.uk/2013/11/talking-to-a-bluetooth-serial-module-with-a-raspberry-pi/">http://blog.dawnrobotics.co.uk/2013/11/talking-to-a-bluetooth-serial-module-with-a-raspberry-pi/</a></li>
+  <li>Edit  the Raspberry Pi&rsquo;s RFCOMM.conf file – Use the middle part of this tutorial concerning  RFCOMM <a href="http://blog.dawnrobotics.co.uk/2013/11/talking-to-a-bluetooth-serial-module-with-a-raspberry-pi/">http://blog.dawnrobotics.co.uk/2013/11/talking-to-a-bluetooth-serial-module-with-a-raspberry-pi/</a></li>
   <ul>
     <li>Make  sure you get rid of the # comment symbols for each line under and including  rfcomm0.</li>
   </ul>
