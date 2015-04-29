@@ -56,4 +56,4 @@
   </ul>
 </ul>
 <p><strong>Visual  Diagram:</strong><br>
-  <a href="http://i136.photobucket.com/albums/q170/amoeller/RoboHand%20Diagram.png~original">http://i136.photobucket.com/albums/q170/amoeller/RoboHand%20Diagram.png~original</a></p>
+  <a href="http://imagizer.imageshack.us/a/img910/2424/gg2C1a.png">http://imagizer.imageshack.us/a/img910/2424/gg2C1a.png</a></p>
