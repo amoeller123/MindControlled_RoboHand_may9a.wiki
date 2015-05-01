@@ -22,6 +22,7 @@
   <li>Python 2.7.3 or greater (NOT Python 3.x)  installed</li>
   <li>Install NeuroPy v0.1 library on Raspberry Pi – Use this  tutorial <a href="http://pythonhosted.org/NeuroPy/">http://pythonhosted.org//NeuroPy/</a></li>
   <li>Arduino software (this can be on a  separate computer) to write the Sketch on the Arduino. </li>
+  <li>pyserial 2.7 or greater installed – Find it  here <a href="https://pypi.python.org/pypi/pyserial">https://pypi.python.org/pypi/pyserial</a></li>
 </ul>
 <p><strong>Steps  Taken:</strong></p>
 <ul>
